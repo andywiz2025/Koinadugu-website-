@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Koinadugu District Family | Land of Powerful Mixtures</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <style>
+      :root {
+        --k-green: #1b4332; /* Deep Lush Green */
+        --k-gold: #d4af37; /* Logo Gold */
+        --k-earth: #5d3a1a; /* Mountain Soil */
+        --k-light: #fdfaf5; /* Parchment White */
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        font-family: "Georgia", serif;
+        background: var(--k-light);
+        color: #333;
+        line-height: 1.7;
+      }
+
+      /* Branding Header */
+      header {
+        background: white;
+        padding: 30px 5%;
+        text-align: center;
+        border-bottom: 5px solid var(--k-gold);
+      }
+      .logo-img {
+        height: 140px;
+        margin-bottom: 10px;
+      } /* Replace src in HTML */
+      .slogan {
+        font-family: "Arial", sans-serif;
+        font-weight: bold;
+        color: var(--k-earth);
+        letter-spacing: 4px;
+        text-transform: uppercase;
+        font-size: 1.1rem;
+      }
+
+      /* Master Navigation */
+      nav {
+        background: var(--k-green);
+        padding: 15px 0;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+      }
+      nav a {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+        font-size: 0.85rem;
+        text-transform: uppercase;
+        padding: 8px 15px;
+        transition: 0.3s;
+        border-radius: 4px;
+      }
+      nav a:hover {
+        background: var(--k-gold);
+        color: var(--k-green);
+      }
+
+      /* Hero Banner */
+      .hero {
+        height: 65vh;
+        background:
+          linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+          url("your-hero-mountain-image.jpg"); /* INSERT LOCAL IMAGE */
+        background-size: cover;
+        background-position: center;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        text-align: center;
+      }
+      .hero h1 {
+        font-size: 3.5rem;
+        margin-bottom: 10px;
+        text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.7);
+      }
+      .est-badge {
+        color: var(--k-gold);
+        font-weight: bold;
+        letter-spacing: 2px;
+        border: 1px solid var(--k-gold);
+        padding: 5px 15px;
+        margin-top: 15px;
+      }
+
+      /* History & De-amalgamation Section */
+      .history-summary {
+        padding: 80px 10%;
+        background: white;
+        text-align: center;
+      }
+      .history-summary h2 {
+        color: var(--k-green);
+        font-size: 2.2rem;
+        margin-bottom: 25px;
+      }
+      .history-content {
+        max-width: 850px;
+        margin: 0 auto;
+        font-size: 1.15rem;
+        color: #555;
+      }
+
+      /* Chiefdom Grid */
+      .chiefdom-section {
+        padding: 80px 5%;
+        background: #f2f0e9;
+        text-align: center;
+      }
+      .chiefdom-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 20px;
+        margin-top: 40px;
+      }
+      .chiefdom-card {
+        background: white;
+        padding: 25px;
+        text-decoration: none;
+        color: var(--k-green);
+        font-weight: bold;
+        border-radius: 8px;
+        border: 1px solid #ddd;
+        transition: 0.3s;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+      }
+      .chiefdom-card:hover {
+        transform: translateY(-5px);
+        border-color: var(--k-gold);
+        background: var(--k-green);
+        color: white;
+      }
+      .chiefdom-card span {
+        display: block;
+        font-size: 0.75rem;
+        color: #888;
+        text-transform: uppercase;
+        margin-top: 8px;
+      }
+      .chiefdom-card:hover span {
+        color: var(--k-gold);
+      }
+
+      /* News & Affairs Section */
+      .news-section {
+        padding: 80px 10%;
+        background: white;
+      }
+      .news-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 30px;
+        margin-top: 30px;
+      }
+      .news-card {
+        border-radius: 8px;
+        overflow: hidden;
+        border: 1px solid #eee;
+        transition: 0.3s;
+      }
+      .news-card:hover {
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+      }
+      .news-img {
+        height: 200px;
+        background: #ddd;
+        background-size: cover;
+        background-position: center;
+      }
+      .news-body {
+        padding: 20px;
+      }
+      .news-body small {
+        color: var(--k-gold);
+        font-weight: bold;
+      }
+
+      /* Footer */
+      footer {
+        background: #1a1a1a;
+        color: #ccc;
+        padding: 60px 10% 20px;
+        text-align: center;
+      }
+      .footer-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 40px;
+        text-align: left;
+        margin-bottom: 40px;
+      }
+      .footer-bottom {
+        border-top: 1px solid #333;
+        padding-top: 20px;
+        font-size: 0.8rem;
+        letter-spacing: 1px;
+      }
+
+      @media (max-width: 768px) {
+        .hero h1 {
+          font-size: 2.2rem;
+        }
+        nav a {
+          font-size: 0.7rem;
+          padding: 5px 8px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <img
+        src="logo.png"
+        alt="Koinadugu District Family Logo"
+        class="logo-img"
+      />
+      <h1>KOINADUGU DISTRICT FAMILY</h1>
+      <div class="slogan">"Land of Powerful Mixtures"</div>
+    </header>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="current-affairs.html">News & Affairs</a>
+      <a href="chiefdoms.html">10 Chiefdoms</a>
+      <a href="philanthropy.html">Philanthropy</a>
+      <a href="history.html">History & Culture</a>
+      <a href="donations.html">Donations</a>
+      <a href="idea-sharing.html">Idea Sharing</a>
+      <a href="advocacy.html">Advocacy</a>
+    </nav>
+
+    <section
+      class="hero"
+      style="
+        background-image:
+          linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+          url(&quot;local-mountain.jpg&quot;);
+      "
+    >
+      <h1>Strength in Unity</h1>
+      <p>A unified portal for the progress of the people of Koinadugu.</p>
+      <div class="est-badge">ESTABLISHED 2020</div>
+    </section>
+
+    <section class="history-summary">
+      <h2>The Journey Since 2017</h2>
+      <div class="history-content">
+        <p>
+          Following the historic <strong>2017 de-amalgamation</strong> which saw
+          the creation of Falaba District, Koinadugu emerged as a focused
+          powerhouse of 10 sovereign chiefdoms. From the heights of Mount
+          Bintumani to the vibrant markets of Kabala, our identity is forged by
+          a <strong>"Powerful Mixture"</strong> of Kuranko, Fula, Limba,
+          Mandingo, and Yalunka heritages.
+        </p>
+        <p style="margin-top: 20px">
+          The <strong>Koinadugu District Family</strong> was born in 2020 to be
+          the bridge between our rich history and a developed future, ensuring
+          no son or daughter is left behind.
+        </p>
+      </div>
+    </section>
+  </body>
+</html>

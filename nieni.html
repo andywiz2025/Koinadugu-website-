@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nieni Chiefdom Portal | Koinadugu District Family</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <style>
+      :root {
+        --k-green: #1b4332;
+        --k-gold: #d4af37;
+        --k-earth: #5d3a1a;
+        --k-light: #fdfaf5;
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        font-family: "Georgia", serif;
+        background: var(--k-light);
+        color: #333;
+        line-height: 1.6;
+      }
+
+      nav {
+        background: var(--k-green);
+        padding: 15px 5%;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+        border-bottom: 3px solid var(--k-gold);
+      }
+      nav a {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+        font-size: 0.8rem;
+        text-transform: uppercase;
+        padding: 5px 10px;
+        transition: 0.3s;
+      }
+      nav a:hover {
+        color: var(--k-gold);
+      }
+
+      .chiefdom-header {
+        background:
+          linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+          url("chiefdom-nieni.jpg");
+        height: 350px;
+        color: white;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        border-bottom: 6px solid var(--k-gold);
+        padding: 20px;
+      }
+      .hq-badge {
+        background: var(--k-gold);
+        color: white;
+        padding: 5px 15px;
+        border-radius: 20px;
+        font-size: 0.9rem;
+        margin-top: 10px;
+        font-weight: bold;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+      }
+
+      .container {
+        max-width: 1200px;
+        margin: 40px auto;
+        padding: 0 20px;
+        display: grid;
+        grid-template-columns: 1.8fr 1fr;
+        gap: 40px;
+      }
+
+      .card {
+        background: white;
+        padding: 35px;
+        border-radius: 12px;
+        margin-bottom: 30px;
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+        border-top: 5px solid var(--k-green);
+      }
+      h2 {
+        color: var(--k-green);
+        margin-bottom: 20px;
+        border-bottom: 2px solid #eee;
+        padding-bottom: 10px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      h3 {
+        color: var(--k-earth);
+        margin-top: 25px;
+        margin-bottom: 10px;
+      }
+
+      .sections-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 30px;
+        margin-top: 30px;
+      }
+      .section-card {
+        background: white;
+        padding: 25px;
+        border-radius: 12px;
+        border: 1px solid #eee;
+        transition: 0.3s;
+      }
+      .section-card:hover {
+        transform: translateY(-5px);
+        border-color: var(--k-gold);
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.05);
+      }
+      .section-card i {
+        font-size: 2rem;
+        color: var(--k-gold);
+        margin-bottom: 15px;
+      }
+      .section-card h4 {
+        color: var(--k-green);
+        margin-bottom: 10px;
+      }
+
+      .need-item {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        margin-bottom: 15px;
+        padding: 15px;
+        background: #fff5e6;
+        border-radius: 8px;
+        border-left: 4px solid #d9534f;
+      }
+      .need-item i {
+        color: #d9534f;
+        font-size: 1.3rem;
+      }
+
+      .btn-support {
+        background: var(--k-green);
+        color: white;
+        padding: 15px 30px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        font-weight: bold;
+        width: 100%;
+        text-transform: uppercase;
+      }
+      .btn-support:hover {
+        background: var(--k-gold);
+      }
+
+      footer {
+        background: #111;
+        color: white;
+        padding: 40px;
+        text-align: center;
+        margin-top: 60px;
+        font-size: 0.8rem;
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <a href="index.html">Main Home</a>
+      <a href="chiefdoms.html">All 10 Chiefdoms</a>
+      <a href="current-affairs.html">News</a>
+      <a href="philanthropy.html">Donations</a>
+    </nav>
+
+    <header class="chiefdom-header">
+      <h1 style="font-size: 3.5rem; margin: 0; letter-spacing: 2px">
+        Nieni Chiefdom Portal
+      </h1>
+      <div class="hq-badge">Post-2017 Headquarters: Yiffin</div>
+    </header>
+
+    <div class="container">
+      <main>
+        <section class="card">
+          <h2><i class="fas fa-users"></i> The Nieni Mixture</h2>
+          <p>
+            Located in the sacred, high-altitude plateau and home to Mount
+            Bintumani (Loma Mansa), Nieni Chiefdom is a vital pillar of
+            Koinadugu. The region de-amalgamated in 2017, reclaiming its history
+            as a paramount administrative center. Nieni prides itself on its
+            deep **Kuranko** heritage, where master farmers have generations of
+            experience in vast rice cultivation and world-class **cattle
+            rearing**. Nieni is an agricultural powerhouse, defining the
+            economic heartbeat of the district.
+          </p>
+        </section>
+
+        <div class="sections-grid">
+          <div class="section-card">
+            <i class="fas fa-newspaper"></i>
+            <h4>Current Affairs</h4>
+            <p style="font-size: 0.9rem; color: #666">
+              Yiffin Market is reporting record trade volume in local rice.
+              Chiefdom Council is finalizing the Nieni Water Management Plan.
+            </p>
+          </div>
+
+          <div class="section-card">
+            <i class="fas fa-road"></i>
+            <h4>Road Network</h4>
+            <p style="font-size: 0.9rem; color: #666">
+              Top Priority: Advocacy for the stabilization of the 'Koinadugu
+              Highway' feeder link to ensure year-round transit from Yiffin.
+            </p>
+          </div>
+
+          <div class="section-card">
+            <i class="fas fa-chart-line"></i>
+            <h4>Opportunities</h4>
+            <p style="font-size: 0.9rem; color: #666">
+              Nieni is a primary site for agricultural investment, specifically
+              in **cattle rearing**, large-scale rice milling, and eco-tourism
+              near Mount Bintumani.
+            </p>
+          </div>
+
+          <div class="section-card">
+            <i class="fas fa-hospital-symbol"></i>
+            <h4>Health Services</h4>
+            <p style="font-size: 0.9rem; color: #666">
+              The Yiffin Health Center requires consistent power (solar) and
+              diagnostic equipment to serve the booming population.
+            </p>
+          </div>
+        </div>
+      </main>
+
+      <aside>
+        <section
+          class="card"
+          style="border: 3px solid var(--k-gold); border-top: none"
+        >
+          <h3 style="color: var(--k-earth); margin-top: 0; text-align: center">
+            <i class="fas fa-exclamation-triangle" style="color: #d9534f"></i>
+            Top 3 Urgent Needs
+          </h3>
+          <p
+            style="
+              font-size: 0.85rem;
+              color: #777;
+              text-align: center;
+              margin-bottom: 20px;
+            "
+          >
+            Priorities verified by the Nieni Chiefdom Council:
+          </p>
+
+          <div class="need-item">
+            <i class="fas fa-faucet"></i>
+            <span>Safe Water Well (Yiffin Center)</span>
+          </div>
+          <div class="need-item">
+            <i class="fas fa-book"></i>
+            <span>Nieni Community Primary Supplies</span>
+          </div>
+          <div class="need-item">
+            <i class="fas fa-bolt"></i>
+            <span>Solar Power for Yiffin Clinic</span>
+          </div>
+
+          <a href="philanthropy.html" style="text-decoration: none"
+            ><button class="btn-support">Sponsor a Nieni Cause</button></a
+          >
+        </section>
+      </aside>
+    </div>
+
+    <footer>
+      <p>&copy; 2026 Koinadugu District Family | Established 2020</p>
+      <p>A Unified Platform for the 10 Post-2017 Chiefdoms</p>
+    </footer>
+  </body>
+</html>

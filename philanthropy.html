@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Philanthropy | Koinadugu District Family</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <style>
+      :root {
+        --k-green: #1b4332;
+        --k-gold: #d4af37;
+        --k-earth: #5d3a1a;
+        --k-light: #fdfaf5;
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        font-family: "Georgia", serif;
+        background: var(--k-light);
+        color: #333;
+        line-height: 1.6;
+      }
+
+      nav {
+        background: var(--k-green);
+        padding: 15px 5%;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+        border-bottom: 3px solid var(--k-gold);
+      }
+      nav a {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+        font-size: 0.8rem;
+        text-transform: uppercase;
+        padding: 5px 10px;
+        transition: 0.3s;
+      }
+      nav a:hover {
+        color: var(--k-gold);
+      }
+
+      .donate-hero {
+        height: 40vh;
+        background:
+          linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+          url("giving-bg.jpg");
+        background-size: cover;
+        background-position: center;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        text-align: center;
+      }
+
+      .section {
+        padding: 60px 10%;
+      }
+      .tier-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 25px;
+        margin-top: 40px;
+      }
+      .tier-card {
+        background: white;
+        padding: 40px;
+        text-align: center;
+        border-radius: 8px;
+        border-top: 5px solid var(--k-gold);
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+      }
+      .tier-card h3 {
+        color: var(--k-green);
+        margin-bottom: 10px;
+      }
+      .price {
+        font-size: 2.5rem;
+        font-weight: bold;
+        color: var(--k-earth);
+        margin: 15px 0;
+      }
+
+      .btn-give {
+        background: var(--k-green);
+        color: white;
+        padding: 12px 30px;
+        border: none;
+        border-radius: 5px;
+        font-weight: bold;
+        cursor: pointer;
+        text-transform: uppercase;
+      }
+      .btn-give:hover {
+        background: var(--k-gold);
+      }
+
+      footer {
+        background: #111;
+        color: white;
+        padding: 40px;
+        text-align: center;
+        font-size: 0.8rem;
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="current-affairs.html">News</a>
+      <a href="history.html">History</a>
+      <a href="philanthropy.html" style="color: var(--k-gold)">Philanthropy</a>
+      <a href="advocacy.html">Advocacy Hub</a>
+    </nav>
+
+    <header class="donate-hero">
+      <h1>Philanthropy for Progress</h1>
+      <p>Empowering the 10 Chiefdoms through Collective Giving</p>
+    </header>
+
+    <section class="section">
+      <div style="text-align: center; max-width: 800px; margin: 0 auto">
+        <h2 style="color: var(--k-green)">Our Mission</h2>
+        <p>
+          Established in 2020, our philanthropic arm ensures that the 2017
+          de-amalgamation leads to tangible development. We focus on Education,
+          Health, and Clean Water.
+        </p>
+      </div>
+
+      <div class="tier-grid">
+        <div class="tier-card">
+          <h3>Bronze Partner</h3>
+          <div class="price">$50</div>
+          <p>
+            Covers educational materials for one rural classroom in the Diang
+            axis.
+          </p>
+          <br /><button class="btn-give">Donate Now</button>
+        </div>
+        <div class="tier-card" style="border-color: var(--k-green)">
+          <h3>Silver Guardian</h3>
+          <div class="price">$250</div>
+          <p>
+            Funds clean water initiatives or solar lighting for community
+            centers.
+          </p>
+          <br /><button class="btn-give">Donate Now</button>
+        </div>
+        <div class="tier-card">
+          <h3>Gold Visionary</h3>
+          <div class="price">$1,000</div>
+          <p>
+            Directly sponsors major infrastructure or high-level district
+            advocacy programs.
+          </p>
+          <br /><button class="btn-give">Donate Now</button>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 Koinadugu District Family | Established 2020</p>
+    </footer>
+  </body>
+</html>

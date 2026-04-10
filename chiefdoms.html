@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The 10 Sovereign Councils | Koinadugu District Family</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <style>
+      :root {
+        --k-green: #1b4332;
+        --k-gold: #d4af37;
+        --k-earth: #5d3a1a;
+        --k-light: #fdfaf5;
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        background: var(--k-light);
+        color: #333;
+        line-height: 1.6;
+      }
+
+      /* THE UNIFIED NAVIGATION MENU (GLOBAL STANDARD) */
+      nav {
+        background: var(--k-green);
+        padding: 15px 5%;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+        border-bottom: 3px solid var(--k-gold);
+      }
+      nav a {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+        font-size: 0.8rem;
+        text-transform: uppercase;
+        padding: 5px 10px;
+        transition: 0.3s;
+      }
+      nav a:hover {
+        color: var(--k-gold);
+      }
+
+      /* Hub Header */
+      .hub-header {
+        background:
+          linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+          url("district-unity.jpg");
+        height: 300px;
+        color: white;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        border-bottom: 6px solid var(--k-gold);
+        padding: 20px;
+      }
+
+      /* Sovereign Council Panels Grid */
+      .councils-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 30px;
+        max-width: 1200px;
+        margin: 40px auto;
+        padding: 0 20px;
+      }
+
+      .council-card {
+        background: white;
+        padding: 25px;
+        border-radius: 12px;
+        border: 1px solid #eee;
+        text-align: center;
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+        border-top: 5px solid var(--k-green);
+        transition: 0.3s;
+      }
+      .council-card:hover {
+        transform: translateY(-5px);
+        border-color: var(--k-gold);
+      }
+
+      .council-card h3 {
+        color: var(--k-green);
+        margin-bottom: 10px;
+      }
+      .council-card p {
+        font-size: 0.9rem;
+        color: #666;
+        margin-bottom: 20px;
+      }
+
+      /* Navigation Button to Sovereign Portal */
+      .btn-portal {
+        background: var(--k-gold);
+        color: white;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        font-weight: bold;
+        text-transform: uppercase;
+        font-size: 0.8rem;
+        text-decoration: none;
+        display: inline-block;
+        transition: 0.3s;
+      }
+      .btn-portal:hover {
+        background: var(--k-green);
+      }
+
+      /* Unified Footer */
+      footer {
+        background: #111;
+        color: white;
+        padding: 40px;
+        text-align: center;
+        margin-top: 60px;
+        font-size: 0.8rem;
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <a href="index.html">Main Home</a>
+      <a href="current-affairs.html">Current Affairs</a>
+      <a href="chiefdoms.html">The 10 Sovereign Councils</a>
+      <a href="philanthropy.html">Causes & Donations</a>
+      <a href="history.html">History & Heritage</a>
+    </nav>
+
+    <header class="hub-header">
+      <h1 style="font-size: 3rem; margin: 0; letter-spacing: 2px">
+        The 10 Sovereign Councils
+      </h1>
+      <div
+        style="
+          background: white;
+          color: var(--k-green);
+          padding: 5px 15px;
+          border-radius: 20px;
+          font-size: 0.9rem;
+          margin-top: 10px;
+          font-weight: bold;
+          text-transform: uppercase;
+        "
+      >
+        Federated District of Koinadugu
+      </div>
+    </header>
+
+    <div class="councils-grid">
+      <div class="council-card">
+        <h3>Wara Wara Yagala</h3>
+        <p>District Capital & Urban Core (Limba/Fula Axis)</p>
+        <a href="warawara-yagala.html" class="btn-portal"
+          >View Sovereign Portal</a
+        >
+      </div>
+
+      <div class="council-card">
+        <h3>Kasunko</h3>
+        <p>HQ: Fadugu. Trade Corridor & Heritage (Limba Axis)</p>
+        <a href="kasunko-fadugu.html" class="btn-portal"
+          >View Sovereign Portal</a
+        >
+      </div>
+
+      <div class="council-card">
+        <h3>Gbonkobor Kayaka</h3>
+        <p>De-amalgamated Core. Ronko Heritage (Limba Axis)</p>
+        <a href="gbonkobor.html" class="btn-portal">View Sovereign Portal</a>
+      </div>
+
+      <div class="council-card">
+        <h3>Kalian</h3>
+        <p>Upland Agriculture & Culture (Kuranko Axis)</p>
+        <a href="kalian.html" class="btn-portal">View Sovereign Portal</a>
+      </div>
+
+      <div class="council-card">
+        <h3>Diang</h3>
+        <p>Vast Cattle & 'Feed Salone' Hub (Kuranko Axis)</p>
+        <a href="diang.html" class="btn-portal">View Sovereign Portal</a>
+      </div>
+
+      <div class="council-card">
+        <h3>Nieni</h3>
+        <p>HQ: Yiffin. Rice & Loma Mansa Hub (Kuranko Axis)</p>
+        <a href="nieni.html" class="btn-portal">View Sovereign Portal</a>
+      </div>
+
+      <div class="council-card">
+        <h3>Sengbe</h3>
+        <p>HQ: Yogomaia. Gateway & Trade (Kuranko/Fula Axis)</p>
+        <a href="sengbe.html" class="btn-portal">View  Portal</a>
+      </div>
+
+      <div class="council-card">
+        <h3>Wara Wara Bafodia</h3>
+        <p>Cattle & Grassy Plateau Hub (Limba Axis)</p>
+        <a href="warawara-bafodia.html" class="btn-portal"
+          >View Sovereign Portal</a
+        >
+      </div>
+
+      <div class="council-card">
+        <h3>Kamukeh</h3>
+        <p>De-amalgamated. Mixed Farming (Limba Axis)</p>
+        <a href="kamukeh.html" class="btn-portal">View Sovereign Portal</a>
+      </div>
+
+      <div class="council-card">
+        <h3>Tamiso</h3>
+        <p>Valley Farming & Mountain Heritage (Limba Axis)</p>
+        <a href="tamiso.html" class="btn-portal">View Sovereign Portal</a>
+      </div>
+    </div>
+
+    <footer>
+      <p>&copy; 2026 Koinadugu District Family | Established 2020</p>
+      <p>A Unified Platform for the 10 Post-2017 Chiefdoms</p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Advocacy Hub | Koinadugu District Family</title>
+    <style>
+      :root {
+        --k-green: #1b4332;
+        --k-gold: #d4af37;
+        --k-earth: #5d3a1a;
+        --k-light: #fdfaf5;
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        font-family: "Georgia", serif;
+        background: var(--k-light);
+        color: #333;
+        line-height: 1.6;
+      }
+
+      nav {
+        background: var(--k-green);
+        padding: 15px 5%;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+        border-bottom: 3px solid var(--k-gold);
+      }
+      nav a {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+        font-size: 0.8rem;
+        text-transform: uppercase;
+        padding: 5px 10px;
+        transition: 0.3s;
+      }
+      nav a:hover {
+        color: var(--k-gold);
+      }
+
+      .advocacy-hero {
+        height: 40vh;
+        background:
+          linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+          url("advocacy-bg.jpg");
+        background-size: cover;
+        background-position: center;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        text-align: center;
+      }
+
+      .container {
+        max-width: 1000px;
+        margin: 40px auto;
+        padding: 0 20px;
+      }
+      .proposal-box {
+        background: white;
+        padding: 30px;
+        border-radius: 8px;
+        margin-bottom: 30px;
+        border-left: 6px solid var(--k-green);
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+      }
+      .proposal-box h3 {
+        color: var(--k-green);
+        margin-bottom: 10px;
+      }
+
+      .form-card {
+        background: #eee;
+        padding: 40px;
+        border-radius: 8px;
+        margin-top: 50px;
+      }
+      input,
+      textarea {
+        width: 100%;
+        padding: 12px;
+        margin: 10px 0;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+      }
+      .btn-submit {
+        background: var(--k-earth);
+        color: white;
+        border: none;
+        padding: 15px 30px;
+        cursor: pointer;
+        font-weight: bold;
+        width: 100%;
+      }
+
+      footer {
+        background: #111;
+        color: white;
+        padding: 40px;
+        text-align: center;
+        font-size: 0.8rem;
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="current-affairs.html">News</a>
+      <a href="history.html">History</a>
+      <a href="philanthropy.html">Philanthropy</a>
+      <a href="advocacy.html" style="color: var(--k-gold)">Advocacy Hub</a>
+    </nav>
+
+    <header class="advocacy-hero">
+      <h1>Advocacy & Idea Sharing</h1>
+      <p>A Unified Voice for the People of Koinadugu</p>
+    </header>
+
+    <div class="container">
+      <h2 style="margin-bottom: 30px; color: var(--k-green)">
+        Active Petitions & Rights Advocacy
+      </h2>
+
+      <div class="proposal-box">
+        <h3>Mining Revenue Transparency (Diang Chiefdom)</h3>
+        <p>
+          We are advocating for 20% of surface rent to be directly reinvested
+          into local primary schools in Kondembaia.
+        </p>
+      </div>
+
+      <div class="proposal-box">
+        <h3>Feeder Road Maintenance (Nieni/Kalian Axis)</h3>
+        <p>
+          Advocating for the government to prioritize the Yiffin connector road
+          in the 2027 fiscal budget.
+        </p>
+      </div>
+
+      <div class="form-card">
+        <h3>Submit a Development Proposal</h3>
+        <p style="font-size: 0.9rem; margin-bottom: 15px">
+          Have an idea for the district? Submit it here for the Koinadugu Family
+          to review.
+        </p>
+        <input type="text" placeholder="Your Name" />
+        <input
+          type="text"
+          placeholder="Title of Idea (e.g., New Well in Kasunko)"
+        />
+        <textarea rows="5" placeholder="Describe your proposal..."></textarea>
+        <button class="btn-submit">SUBMIT IDEA</button>
+      </div>
+    </div>
+
+    <footer>
+      <p>&copy; 2026 Koinadugu District Family | Advocating for Growth</p>
+    </footer>
+  </body>
+</html>

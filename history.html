@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>History & Culture | Koinadugu District Family</title>
+    <style>
+      :root {
+        --k-green: #1b4332;
+        --k-gold: #d4af37;
+        --k-earth: #5d3a1a;
+        --k-light: #fdfaf5;
+      }
+
+      body {
+        font-family: "Georgia", serif;
+        background: var(--k-light);
+        color: #333;
+        line-height: 1.8;
+        margin: 0;
+      }
+
+      /* Master Navigation */
+      nav {
+        background: var(--k-green);
+        padding: 15px 5%;
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+      }
+      nav a {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+        text-transform: uppercase;
+        font-size: 0.8rem;
+        letter-spacing: 1px;
+      }
+      nav a:hover {
+        color: var(--k-gold);
+      }
+
+      /* History Header */
+      .history-hero {
+        background:
+          linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+          url("history-bg.jpg"); /* USE LOCAL IMAGE */
+        background-size: cover;
+        background-position: center;
+        height: 450px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        text-align: center;
+      }
+
+      .main-content {
+        max-width: 1000px;
+        margin: -60px auto 80px;
+        background: white;
+        padding: 60px;
+        box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+        border-radius: 8px;
+        border-top: 8px solid var(--k-gold);
+      }
+
+      h2 {
+        color: var(--k-green);
+        font-size: 2.2rem;
+        margin-top: 50px;
+        border-bottom: 2px solid #eee;
+        padding-bottom: 10px;
+      }
+      h3 {
+        color: var(--k-earth);
+        margin-top: 30px;
+        font-style: italic;
+      }
+
+      .citation-box {
+        background: #f0f4f2;
+        padding: 25px;
+        border-left: 5px solid var(--k-green);
+        font-size: 0.95rem;
+        margin: 30px 0;
+      }
+
+      /* Tribal Section */
+      .mixture-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 25px;
+        margin-top: 30px;
+      }
+      .mixture-card {
+        border: 1px solid #ddd;
+        padding: 25px;
+        border-radius: 6px;
+        transition: 0.3s;
+      }
+      .mixture-card:hover {
+        border-color: var(--k-gold);
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+      }
+
+      .chiefdom-list {
+        columns: 2;
+        -webkit-columns: 2;
+        -moz-columns: 2;
+        list-style-position: inside;
+        margin-top: 20px;
+      }
+
+      footer {
+        background: #111;
+        color: #888;
+        padding: 50px;
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="current-affairs.html">Current Affairs</a>
+      <a href="chiefdoms.html">10 Chiefdoms</a>
+      <a href="donations.html">Donations</a>
+    </nav>
+
+    <header class="history-hero">
+      <h1 style="font-size: 3.5rem; letter-spacing: 2px">
+        Heritage of the Plateau
+      </h1>
+      <p
+        style="
+          text-transform: uppercase;
+          letter-spacing: 4px;
+          color: var(--k-gold);
+        "
+      >
+        The Land of Powerful Mixtures
+      </p>
+    </header>
+
+    <main class="main-content">
+      <section>
+        <h2>The 2017 De-amalgamation & Rebirth</h2>
+        <p>
+          Koinadugu District has long been known as the "Guardian of the North."
+          Historically the largest district in Sierra Leone, a major
+          administrative shift occurred in <strong>August 2017</strong>. To
+          bring services closer to the people, the district was divided,
+          creating the new Falaba District to the northeast.
+        </p>
+        <p>
+          Today, Koinadugu stands as a revitalized entity consisting of
+          <strong>10 sovereign chiefdoms</strong>. This de-amalgamation allowed
+          our people to refocus on the Kabala axis—the economic and cultural
+          heartbeat of the plateau. The
+          <strong>Koinadugu District Family (est. 2020)</strong> serves as the
+          unified voice for these ten regions:
+        </p>
+
+        <ul class="chiefdom-list">
+          <li>Warawara Yagala</li>
+          <li>Wara Wara Bafodea</li>
+          <li>Sengbeh</li>
+          <li>Kasunko</li>
+          <li>Tamiso</li>
+          <li>Nieni</li>
+          <li>Kalian</li>
+          <li>Gbonkobor Kayaka</li>
+          <li>Diang</li>
+          <li>Kamukeh</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>The "Powerful Mixture" Philosophy</h2>
+        <p>
+          Our slogan is not merely marketing; it is a reflection of a
+          centuries-old social fabric. Koinadugu is a rare example of peaceful
+          co-existence between five distinct cultural pillars:
+        </p>
+
+        <div class="mixture-grid">
+          <div class="mixture-card">
+            <h3>The Kuranko</h3>
+            <p>
+              The district's largest agricultural force, the Kuranko are master
+              farmers and oral historians whose roots trace back to the ancient
+              Mande migrations of the 17th century.
+            </p>
+          </div>
+          <div class="mixture-card">
+            <h3>The Yalunka</h3>
+            <p>
+              Descendants of the great Dialonké people, they are the historic
+              defenders of the northern hills, known for their resistance and
+              cultural pride in the Musaia and Falaba borders.
+            </p>
+          </div>
+          <div class="mixture-card">
+            <h3>The Limba</h3>
+            <p>
+              The indigenous architects of the hills. They are the creators of
+              the <strong>Ronko</strong>—the hand-woven, bark-dyed gown that
+              remains the ultimate symbol of Koinadugu authority.
+            </p>
+          </div>
+          <div class="mixture-card">
+            <h3>The Fula & Mandingo</h3>
+            <p>
+              The traders and scholars. Their influence brought Islam and
+              trans-Saharan trade networks to Kabala, blending commerce with
+              deep intellectual tradition.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="citation-box">
+        <h4>University Research Spotlight:</h4>
+        <p>
+          According to
+          <strong
+            >Professor Christopher R. DeCorse (Syracuse University)</strong
+          >
+          in his work <em>"Fortified Towns of the Koinadugu Plateau,"</em> our
+          district contains some of the most significant archaeological sites in
+          West Africa. Research proves that during the 19th-century "Sofa Wars,"
+          our ancestors built sophisticated mountain fortresses to protect their
+          communities—proving our legacy of resilience and strategic brilliance.
+        </p>
+      </section>
+
+      <section>
+        <h2>Sacred Landmarks</h2>
+        <h3>Mount Bintumani (Loma Mansa)</h3>
+        <p>
+          Standing at <strong>1,945m</strong>, Mount Bintumani is the highest
+          peak in West Africa west of Cameroon. It is more than a mountain; it
+          is a spiritual monument named after the female spirit that guards the
+          Loma range. It represents the height of our district's ambition.
+        </p>
+
+        <h3>Gbawuria Hill</h3>
+        <p>
+          The "Black Cliff" of Kabala. Legend tells of <strong>Pa Bala</strong>,
+          the guardian for whom Kabala is named. Every New Year, this hill
+          becomes the site of the world's most unique mountain-top festival,
+          proving that our "Mixture" is best celebrated together.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Koinadugu District Family | Land of Powerful Mixtures</p>
+      <p>Research curated for the development and unity of our people.</p>
+    </footer>
+  </body>
+</html>

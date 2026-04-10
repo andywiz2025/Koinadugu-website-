@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Current Affairs | Koinadugu District Family</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <style>
+      :root {
+        --k-green: #1b4332;
+        --k-gold: #d4af37;
+        --k-earth: #5d3a1a;
+        --k-light: #fdfaf5;
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        font-family: "Georgia", serif;
+        background: var(--k-light);
+        color: #333;
+        line-height: 1.6;
+      }
+
+      nav {
+        background: var(--k-green);
+        padding: 15px 5%;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+        border-bottom: 3px solid var(--k-gold);
+      }
+      nav a {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+        font-size: 0.8rem;
+        text-transform: uppercase;
+        padding: 5px 10px;
+        transition: 0.3s;
+      }
+      nav a:hover {
+        color: var(--k-gold);
+      }
+
+      .news-hero {
+        height: 40vh;
+        background:
+          linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+          url("hero-bg.jpg");
+        background-size: cover;
+        background-position: center;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        text-align: center;
+      }
+
+      .container {
+        max-width: 1100px;
+        margin: 50px auto;
+        padding: 0 20px;
+        display: grid;
+        grid-template-columns: 2fr 1fr;
+        gap: 40px;
+      }
+      .article-card {
+        background: white;
+        margin-bottom: 30px;
+        border-radius: 8px;
+        overflow: hidden;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+      }
+      .article-img {
+        height: 250px;
+        background-size: cover;
+        background-position: center;
+      }
+      .article-body {
+        padding: 25px;
+      }
+      .article-body span {
+        color: var(--k-gold);
+        font-weight: bold;
+        font-size: 0.8rem;
+      }
+      .article-body h2 {
+        color: var(--k-green);
+        margin: 10px 0;
+      }
+
+      .sidebar-card {
+        background: var(--k-green);
+        color: white;
+        padding: 25px;
+        border-radius: 8px;
+        position: sticky;
+        top: 100px;
+      }
+
+      footer {
+        background: #111;
+        color: white;
+        padding: 40px;
+        text-align: center;
+        font-size: 0.8rem;
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="current-affairs.html" style="color: var(--k-gold)">News</a>
+      <a href="history.html">History</a>
+      <a href="philanthropy.html">Philanthropy</a>
+      <a href="advocacy.html">Advocacy Hub</a>
+    </nav>
+
+    <div class="news-hero">
+      <h1>District Current Affairs</h1>
+      <p>Real-time Updates from the 10 Sovereign Chiefdoms</p>
+    </div>
+
+    <div class="container">
+      <main>
+        <div class="article-card">
+          <div
+            class="article-img"
+            style="background-image: url(&quot;news-agric.jpg&quot;)"
+          ></div>
+          <div class="article-body">
+            <span>AGRICULTURE | APRIL 2026</span>
+            <h2>Nieni and Diang Leading 'Feed Salone' Success</h2>
+            <p>
+              New reports indicate record vegetable yields in Yiffin and
+              Kondembaia as farmers adopt modern irrigation tools...
+            </p>
+          </div>
+        </div>
+
+        <div class="article-card">
+          <div
+            class="article-img"
+            style="background-image: url(&quot;news-health.jpg&quot;)"
+          ></div>
+          <div class="article-body">
+            <span>HEALTH | MARCH 2026</span>
+            <h2>Kabala Government Hospital Diagnostic Expansion</h2>
+            <p>
+              The District Medical Team welcomes new equipment to reduce the
+              need for travel to Freetown for critical scans...
+            </p>
+          </div>
+        </div>
+      </main>
+
+      <aside>
+        <div class="sidebar-card">
+          <h3>Quick Ticker</h3>
+          <p
+            style="
+              font-size: 0.9rem;
+              margin-top: 15px;
+              border-bottom: 1px solid #ffffff33;
+              padding-bottom: 10px;
+            "
+          >
+            • New bridge construction in Kasunko Fadugu.
+          </p>
+          <p
+            style="
+              font-size: 0.9rem;
+              margin-top: 10px;
+              border-bottom: 1px solid #ffffff33;
+              padding-bottom: 10px;
+            "
+          >
+            • Scholarship portal for 2026 graduates is now live.
+          </p>
+          <p style="font-size: 0.9rem; margin-top: 10px">
+            • Market Day updates for Yogomaia and Kabala Town.
+          </p>
+        </div>
+      </aside>
+    </div>
+
+    <footer>
+      <p>&copy; 2026 Koinadugu District Family | Verified News Source</p>
+    </footer>
+  </body>
+</html>
